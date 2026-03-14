@@ -1,0 +1,8 @@
+pandas
+streamlit
+gspread
+oauth2client
+plotly
+mlxtend
+pyarrow
+fastparquet
